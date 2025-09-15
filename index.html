@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PaginasWebsLM</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <nav class="nav">
+            <div class="nav-brand">
+                <h2>LM</h2>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#servicios">Servicios</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="inicio" class="hero">
+            <div class="hero-content">
+                <h1 class="hero-title">Lautycursos - Desarrollador Web</h1>
+                <p class="hero-subtitle">Creo páginas web increíbles que hacen crecer tu negocio</p>
+                <a href="#contacto" class="cta-button">¡Contrata mis servicios!</a>
+            </div>
+            <div class="hero-animation">
+                <div class="floating-element"></div>
+                <div class="floating-element"></div>
+                <div class="floating-element"></div>
+            </div>
+        </section>
+
+        <!-- Carrusel de imágenes de trabajos -->
+        <section class="image-carousel">
+            <div class="container">
+                <h2 class="carousel-title">Estas Son Mis Páginas Web en Acción</h2>
+                <div class="carousel-container">
+                    <div class="carousel-slide active">
+                        <div class="slide-placeholder">
+                            <img src="i1.png" alt="1">
+                        </div>
+                    </div>
+                    <div class="carousel-slide">
+                        <div class="slide-placeholder">
+                            <img src="i2.png" alt="2">
+                        </div>
+                    </div>
+                    <div class="carousel-slide">
+                        <div class="slide-placeholder">
+                            <img src="i3.png" alt="2">
+                        </div>
+                    </div>
+                    <div class="carousel-slide">
+                        <div class="slide-placeholder">
+                            <img src="i5.png" alt="2">
+                        </div>
+                    </div>
+                    <div class="carousel-slide">
+                        <div class="slide-placeholder">
+                            <img src="i4.png" alt="2">
+                        </div>
+                    </div>
+                    
+                    <!-- Indicadores del carrusel -->
+                    <div class="carousel-indicators">
+                        <span class="indicator active" data-slide="0"></span>
+                        <span class="indicator" data-slide="1"></span>
+                        <span class="indicator" data-slide="2"></span>
+                        <span class="indicator" data-slide="3"></span>
+                        <span class="indicator" data-slide="4"></span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="servicios" class="services">
+            <div class="container">
+                <h2 class="section-title">¿Qué puedo hacer por ti?</h2>
+                <div class="services-grid">
+                    <div class="service-card">
+                        <div class="service-icon">🌐</div>
+                        <h3>Páginas Web Corporativas</h3>
+                        <p>Sitios web profesionales para empresas con diseño moderno y responsivo</p>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon">🛒</div>
+                        <h3>Tiendas Online</h3>
+                        <p>E-commerce completo con carrito de compras y sistema de pagos</p>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon">📱</div>
+                        <h3>Landing Pages</h3>
+                        <p>Páginas optimizadas para conversión y captación de leads</p>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon">🎨</div>
+                        <h3>Rediseño Web</h3>
+                        <p>Moderniza tu sitio actual con las últimas tendencias de diseño</p>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon">⚡</div>
+                        <h3>Páginas Ultrarrápidas</h3>
+                        <p>Sitios optimizados para velocidad y SEO</p>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon">📊</div>
+                        <h3>Dashboards</h3>
+                        <p>Paneles administrativos y sistemas de gestión</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contacto" class="contact">
+            <div class="container">
+                <h2 class="section-title">¿Listo para tu nueva página web y hacer crecer tu negocio?</h2>
+                <div class="contact-content-simple">
+                    <div class="contact-info-center">
+                        <h3>¡Hablemos de tu proyecto!</h3>
+                        <p>Cuéntame qué necesitas y te haré una propuesta increíble. Me especializo en crear páginas web que realmente funcionan.</p>
+                        <div class="contact-details">
+                            <div class="contact-item">
+                                <span class="contact-icon">📱</span>
+                                <span>Contáctame por Instagram</span>
+                            </div>
+                            <div class="instagram-link">
+                                <a href="https://www.instagram.com/lautycursos?igsh=OGgwazZieGFza2M%3D&utm_source=qr" target="_blank" class="ig-button">
+                                    <span class="ig-icon">📸</span>
+                                    Lautycursos
+                                </a>
+                                <p class="ig-text">¡Sígueme y manda DM!</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; Creando páginas web increíbles.</p>
+            <div class="social-links">
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Carrusel automático
+        let currentSlide = 0;
+        const slides = document.querySelectorAll('.carousel-slide');
+        const indicators = document.querySelectorAll('.indicator');
+        const totalSlides = slides.length;
+
+        function showSlide(index) {
+            slides.forEach(slide => slide.classList.remove('active'));
+            indicators.forEach(indicator => indicator.classList.remove('active'));
+            
+            slides[index].classList.add('active');
+            indicators[index].classList.add('active');
+        }
+
+        function nextSlide() {
+            currentSlide = (currentSlide + 1) % totalSlides;
+            showSlide(currentSlide);
+        }
+
+        // Cambio automático cada 3 segundos
+        setInterval(nextSlide, 3000);
+
+        // Click en indicadores
+        indicators.forEach((indicator, index) => {
+            indicator.addEventListener('click', () => {
+                currentSlide = index;
+                showSlide(currentSlide);
+            });
+        });
+
+        // Navegación suave
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        // Formulario
+        document.querySelector('.contact-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const submitButton = this.querySelector('.submit-button');
+            const originalText = submitButton.innerHTML;
+            
+            submitButton.innerHTML = '<span>Enviando...</span><span class="button-icon">⏳</span>';
+            submitButton.disabled = true;
+            
+            setTimeout(() => {
+                alert('¡Mensaje enviado! Te contactaré por Instagram pronto 📱');
+                this.reset();
+                submitButton.innerHTML = originalText;
+                submitButton.disabled = false;
+            }, 1500);
+        });
+
+        // Efecto header scroll
+        window.addEventListener('scroll', function() {
+            const header = document.querySelector('.header');
+            if (window.scrollY > 100) {
+                header.style.background = 'rgba(255, 255, 255, 0.98)';
+                header.style.boxShadow = '0 2px 20px rgba(0, 0, 0, 0.1)';
+            } else {
+                header.style.background = 'rgba(255, 255, 255, 0.95)';
+                header.style.boxShadow = 'none';
+            }
+        });
+
+        // Animaciones al hacer scroll
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver(function(entries) {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.service-card, .portfolio-item').forEach(el => {
+            el.style.opacity = '0';
+            el.style.transform = 'translateY(30px)';
+            el.style.transition = 'all 0.6s ease';
+            observer.observe(el);
+        });
+    </script>
+</body>
+</html>
